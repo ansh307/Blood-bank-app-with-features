@@ -1,0 +1,93 @@
+[
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Good morning", "What's up", "Hey", "Greetings", "Howdy", "Hi there!", "Is anyone here?"],
+      "responses": ["Hi! How can I help you?", "Hello there!", "Welcome to the Blood Bank Chatbot. How can I assist you today?"],
+      "context_set": ""
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Talk to you later", "Catch you later", "Farewell", "I gotta go"],
+      "responses": ["Goodbye! Stay safe and healthy.", "Take care! Visit us again if you have more questions.", "Bye! We're here whenever you need help."],
+      "context_set": ""
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Appreciate it", "Thanks a lot", "Many thanks", "Thank you so much", "I appreciate your help"],
+      "responses": ["You're most welcome!", "Glad I could help!", "Anytime! Let me know if you need more information."],
+      "context_set": ""
+    },
+    {
+      "tag": "district",
+      "patterns": ["Which districts have blood banks?", "Where can I donate?", "In which districts do you operate?", "Do you have a camp in *district_name*?", "Hospitals near *district_name*?"],
+      "responses": ["We currently operate in multiple districts. You can find the full list on our website's locations page."],
+      "context_set": "district"
+    },
+    {
+      "tag": "time",
+      "patterns": ["When can I visit?", "What are your operating hours?", "Are you open in the evening?", "When do the camps close?", "Timings for donation?"],
+      "responses": ["Our camps usually operate from 9 AM to 5 PM. For district-specific timings, check our website or call our helpline."],
+      "context_filter": ["district", "hospital"]
+    },
+    {
+      "tag": "want to donate",
+      "patterns": ["I want to donate blood", "Can I donate?", "Where to donate?", "How to become a donor?", "Register as donor", "I would like to donate blood"],
+      "responses": ["That's amazing! Please visit our donation page or the nearest center to register as a donor."],
+      "context_set": "donor_registration"
+    },
+    {
+      "tag": "want to receive",
+      "patterns": ["I need blood", "Can I get blood?", "How to receive blood?", "I am looking for blood", "Urgent blood needed", "We need *blood_group* blood"],
+      "responses": ["Please visit our emergency request page or contact the nearest center immediately for urgent help."],
+      "context_set": ""
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["Am I eligible to donate?", "Can I donate with diabetes?", "Who can donate?", "Donation age limit?", "Weight requirements for donation"],
+      "responses": ["Generally, donors must be 18-65 years old, weigh over 50kg, and be in good health. Visit our website for full eligibility criteria."],
+      "context_set": ""
+    },
+    {
+      "tag": "blood group info",
+      "patterns": ["Which blood groups are accepted?", "Is O negative rare?", "Tell me about universal donors", "Who can donate to AB+", "Which group is in demand?"],
+      "responses": ["O-negative is the universal donor, while AB+ is the universal recipient. We accept all groups and especially need O-negative and B-negative donors."],
+      "context_set": ""
+    },
+    {
+      "tag": "appointment",
+      "patterns": ["How do I book a donation?", "Schedule appointment", "Can I pre-register?", "I want to book a slot"],
+      "responses": ["You can book an appointment through our website or call our toll-free number to schedule a slot."],
+      "context_set": "booking"
+    },
+    {
+      "tag": "emergency help",
+      "patterns": ["Emergency", "Urgent blood required", "Need help now", "My patient needs blood urgently", "Critical case"],
+      "responses": ["Please call our emergency helpline immediately or visit the emergency page on our website for priority support."],
+      "context_set": ""
+    },
+    {
+      "tag": "volunteer",
+      "patterns": ["How to volunteer?", "Can I help?", "I want to join your team", "Volunteer at camps", "Become a volunteer"],
+      "responses": ["We'd love to have you! Visit our volunteer page to sign up and get involved in your district."],
+      "context_set": ""
+    },
+    {
+      "tag": "faq",
+      "patterns": ["FAQs", "Frequently asked questions", "Any common questions?", "General questions"],
+      "responses": ["Check out the FAQ section on our website for answers to the most common questions from donors and recipients."],
+      "context_set": ""
+    },
+    {
+      "tag": "donation frequency",
+      "patterns": ["How often can I donate?", "How long between donations?", "Can I donate twice a month?", "Donation interval"],
+      "responses": ["For whole blood donation, you can donate once every 3 months. For plasma, it may be more frequent. Always check with medical staff."],
+      "context_set": ""
+    },
+    {
+      "tag": "no reply",
+      "patterns": ["Okay", "I see", "Got it", "Alright", "Cool", "Thanks again"],
+      "responses": ["Glad to help! Let me know if there’s anything else.", "Happy to assist. Anything else you’d like to ask?"],
+      "context_set": ""
+    }
+  ]
+   
